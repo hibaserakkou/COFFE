@@ -1,0 +1,87 @@
+*{margin: 0%;padding:0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+} 
+
+body{ background-color: #3e2c01;}
+/*navbar*/
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color:              
+     #5b4405;
+    position: sticky;
+    top: 0%;
+    z-index: 100;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;color: rgb(203, 182, 140);
+}
+.menu{ 
+ display: flex;gap: 20px;
+}
+.menu a{
+    color: rgb(255, 252, 252);
+    text-decoration: none;
+}
+.search{
+    padding: 5px;
+    border-radius: 5px;border: none;
+}
+/*hero section*/
+.hero{
+    position: relative;
+    height: 80vh;
+    background: url(LLL.jpeg) center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 50px;
+}
+.hero h1{
+    font-size: 48px;
+    margin-bottom: 10px; 
+    color: rgb(129, 85, 40);
+}
+    
+.hero p { font-size: 18px; margin-bottom: 20px; max-width: 600px; 
+     color: #fffefe;
+    
+
+}
+.hero .buttons button {
+  padding: 10px 25px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero .buttons .play { background-color: #050a04; color: #3c9b24; }
+.hero .buttons .list { background-color: rgb(106, 78, 22); color: #fbfaf8; }
+.hero .buttons button:hover { opacity: 0.8; }
+
+/* Movie Cards */
+.movies {
+  padding: 20px 50px;
+}
+.movies h2 { margin-bottom: 15px; 
+    color: aliceblue;
+
+}
+.movie-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+.movie-list img {
+  width: 280px;
+  border-radius: 520px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+.movie-list img:hover { transform: scale(1.1); }
